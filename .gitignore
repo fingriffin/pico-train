@@ -171,4 +171,6 @@ runs/
 wandb/
 configs/
 
+# IDE specific files
 .vscode/
+.idea/
